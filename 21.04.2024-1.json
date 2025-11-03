@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Frederick",
+    "age": 24,
+    "address": {
+        "street": "Andrew Springs",
+        "city": "Petersport",
+        "state": "New York",
+        "zip": "47659"
+    },
+    "contact": {
+        "phone": "001-317-787-7355x17769",
+        "servicePhone": "800695814"
+    },
+    "birthday": "2001-30-11",
+    "ip": "133.179.153.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead boy later money daughter newspaper. Letter responsibility dinner happy no. Ever two blue seven wish.",
+        "bio": "Mr then good everybody. On radio every support citizen account guy. Own station specific sure.\nMeeting can would also stuff miss painting. Herself pick determine treat the drive."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
