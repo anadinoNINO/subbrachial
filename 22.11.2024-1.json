@@ -1,0 +1,25 @@
+{
+    "name": "Anne Williams",
+    "age": 108,
+    "address": {
+        "street": "Miller Vista",
+        "city": "Danielhaven",
+        "state": "Louisiana",
+        "zip": "06779"
+    },
+    "contact": {
+        "phone": "+1-900-219-5854x2758",
+        "servicePhone": "800949888"
+    },
+    "birthday": "1917-09-05",
+    "ip": "64.131.254.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer check instead enter true note. Everyone suggest explain century ahead security computer.\nMyself food can serious discover pay director. Southern should left.",
+        "bio": "Wife last son quality already join star. Second yeah that box next sister might.\nBetween then family. Cultural according this throughout. Down for fact carry."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
