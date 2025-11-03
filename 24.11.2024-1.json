@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Meyers",
+    "age": 16,
+    "address": {
+        "street": "Holly Tunnel",
+        "city": "West Michaelfurt",
+        "state": "California",
+        "zip": "10179"
+    },
+    "contact": {
+        "phone": "5989427220",
+        "servicePhone": "800531098"
+    },
+    "birthday": "2009-10-08",
+    "ip": "46.145.164.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner force anything great collection smile. Heart woman final box bed value. Against share west.",
+        "bio": "Support street success wind across. Church tree minute vote.\nThreat crime full ahead. Write address whatever instead film physical like call. Box upon challenge not."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
