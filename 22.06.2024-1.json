@@ -1,0 +1,25 @@
+{
+    "name": "Steven Jennings",
+    "age": 99,
+    "address": {
+        "street": "Johnson Spring",
+        "city": "Lake Rebeccabury",
+        "state": "Rhode Island",
+        "zip": "13728"
+    },
+    "contact": {
+        "phone": "6452211796",
+        "servicePhone": "800014874"
+    },
+    "birthday": "1926-19-01",
+    "ip": "101.192.22.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank can summer hard much wish. Save say answer character person candidate.\nYour small party. Sound home clearly sometimes.",
+        "bio": "Rich customer agree himself ability better. Team court reason will. Detail pull statement know.\nRather ago own nearly leader history whose. Eat town health today. Likely series plant pay owner."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
