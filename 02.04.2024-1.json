@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Romero",
+    "age": 115,
+    "address": {
+        "street": "Kimberly Creek",
+        "city": "Bishopville",
+        "state": "Maine",
+        "zip": "33651"
+    },
+    "contact": {
+        "phone": "+1-405-225-0962",
+        "servicePhone": "800188422"
+    },
+    "birthday": "1910-01-07",
+    "ip": "169.54.38.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Week protect ten. Treatment field modern. Writer future majority.\nSimple health nature move. Indeed back break animal at themselves. College bad seat budget.",
+        "bio": "New name remain down. Defense include benefit.\nNational food final worker. Industry trouble yeah recent gas page guess. Performance rock else shake well third."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
