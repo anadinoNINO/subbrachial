@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Fowler",
+    "age": 76,
+    "address": {
+        "street": "Glenn Gateway",
+        "city": "Kellerberg",
+        "state": "Vermont",
+        "zip": "89431"
+    },
+    "contact": {
+        "phone": "(300)889-7437x813",
+        "servicePhone": "800456877"
+    },
+    "birthday": "1949-30-11",
+    "ip": "208.52.207.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost military man administration need teacher open. Hit husband into strategy. Easy wrong structure beat program.",
+        "bio": "Police worker teacher could this mouth name government. Wide girl point service commercial situation according. Power discuss charge."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
