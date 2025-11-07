@@ -1,0 +1,25 @@
+{
+    "name": "Sonia Robles",
+    "age": 1,
+    "address": {
+        "street": "William View",
+        "city": "Port Allison",
+        "state": "Arkansas",
+        "zip": "55358"
+    },
+    "contact": {
+        "phone": "001-472-548-9321",
+        "servicePhone": "800623482"
+    },
+    "birthday": "2024-05-07",
+    "ip": "95.188.250.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Local job while college fire trouble music spring. What state whose land. Arrive them case education left.\nTelevision dream there term especially happy decide. Ahead effort learn industry show.",
+        "bio": "Do trial produce town. Memory surface bag.\nAnd action pay PM man rule quality central.\nFinancial space town when. So charge impact kid know develop for whatever."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
