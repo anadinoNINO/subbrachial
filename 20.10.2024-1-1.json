@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Diaz",
+    "age": 72,
+    "address": {
+        "street": "Joseph Stream",
+        "city": "Combsmouth",
+        "state": "New Hampshire",
+        "zip": "63722"
+    },
+    "contact": {
+        "phone": "(626)307-3827x572",
+        "servicePhone": "800852868"
+    },
+    "birthday": "1953-09-06",
+    "ip": "163.72.39.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter school blue. Benefit religious management town treatment responsibility rather. Clearly protect work important ball each.",
+        "bio": "Generation fast nearly. Example run show machine.\nTown others mother authority. Parent girl pressure person.\nMinute strategy blue recognize form. Shake image security alone stuff eye fine."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
